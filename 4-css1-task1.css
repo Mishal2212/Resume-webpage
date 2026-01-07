@@ -1,0 +1,241 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.basic{
+    background-color: rgb(32, 32, 74);
+    color: white;
+    height: 250px;
+    width: auto;
+    text-align: center;
+    padding-top: 80px;
+}
+
+#name{
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#kaam{
+    font-size: 15px;
+    padding-top: 10px;
+    font-style: italic;
+}
+
+.about{
+    height: 220px;
+    width: 1200px;
+    background-color: rgba(248, 229, 229, 0.708);
+    text-align: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 20px;
+}
+.me{
+    padding: 50px;
+}
+#ham{
+    font-size: 35px;  
+}
+#dam{
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.education{
+    height: 220px;
+    width: 1200px;
+    background-color:lightblue;
+    text-align: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 20px;
+}
+.ded{
+    padding: 50px;
+    width:1000px;
+    margin-left: 100px;
+}
+#clg{
+    font-size: 20px;
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}
+#hsc{
+    font-size: 20px;
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}
+.skills{
+    height: 310px;
+    width: 1200px;
+    background-color: rgba(219, 219, 86, 0.532);
+    text-align: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 20px;
+}
+.dsk{
+    padding: 45px;
+    width:1000px;
+    height: 30px;
+    margin-left: 100px;
+    font-weight: bold;
+}
+#hsk{
+    font-size: 35px;
+    height: 30px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+#fed{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+#java{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+#nextjs{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+#uiux{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+.projects{
+    height: 280px;
+    width: 1200px;
+    background-color: #fcbcfc;
+    text-align: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 20px;
+}
+.dpr{
+    padding:50px;
+    width:1000px;
+    height: 30px;
+    margin-left: 100px;
+    font-weight: bold;
+}
+#hpr{
+    font-size: 35px;
+    height: 30px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+#pwb{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+#lp{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+#bl{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+.contact{
+    height: 280px;
+    width: 1200px;
+    background-color: rgb(174, 247, 249);
+    text-align: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 20px;
+}
+.dcm{
+    padding:50px;
+    width:1000px;
+    height: 30px;
+    margin-left: 100px;
+    font-weight: bold;
+}
+#hcm{
+    font-size: 35px;
+    height: 30px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+#email{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+#phone{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+#instagram{
+    font-size: 20px;
+    margin-top: 15px;
+    background-color: white;
+    height: 30px;
+    padding: 5px;
+    font-weight: bold;
+}
+.last{
+    height: 60px;
+    width:auto;
+    background-color: rgb(4, 6, 6);
+    text-align: center;
+    margin-top: 20px;
+}
+.dlast{
+    width:auto;
+    font-weight: bold;
+    text-align: center;
+}
+#hlast{
+    padding-top: 22px;
+    font-size: 15px;
+    color: white;
+}
